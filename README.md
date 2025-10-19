@@ -1,0 +1,1 @@
+# Deriv-Hybrid-Auto-Trading-bot
